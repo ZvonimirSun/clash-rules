@@ -4,7 +4,6 @@ payload:
   - DOMAIN-SUFFIX,deeplx.org
   - PROCESS-NAME,WXWork.exe
   - PROCESS-NAME,wwmapp.exe
-  - PROCESS-NAME,WXWorkWeb.exe
   - PROCESS-NAME,WeMailNode_x64.exe
   - PROCESS-NAME,Weixin.exe
   - PROCESS-NAME,WeChatAppEx.exe
