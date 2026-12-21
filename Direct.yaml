@@ -13,7 +13,7 @@ payload:
   - DOMAIN-SUFFIX,linuxdo.org
   - DOMAIN-SUFFIX,oracle.com
   - DOMAIN-SUFFIX,oraclecloud.com
-  - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
-  - DOMAIN-SUFFIX,ts.net,DIRECT
-  - PROCESS-NAME,tailscaled.exe,DIRECT
-  - PROCESS-NAME,tailscaled,DIRECT
+  - DOMAIN-SUFFIX,888846666.xyz
+  - DOMAIN-SUFFIX,8884666.xyz
+  - DOMAIN-SUFFIX,iszy.xyz
+  - DOMAIN-SUFFIX,ovooo.cc
